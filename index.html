@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Review</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Helvetica, Arial, sans-serif;
+  background:#f0f2f5;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.card{
+  background:#fff;
+  width:390px;
+  padding:28px;
+  border-radius:8px;
+  box-shadow:0 2px 12px rgba(0,0,0,.15);
+}
+h1{
+  font-size:20px;
+  color:#1c1e21;
+  margin-bottom:10px;
+}
+p{
+  font-size:14px;
+  color:#606770;
+  line-height:1.5;
+}
+.loader{
+  margin:20px auto;
+  width:40px;
+  height:40px;
+  border:4px solid #ccd0d5;
+  border-top:4px solid #1877f2;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+}
+small{
+  color:#8a8d91;
+}
+@keyframes spin{
+  to{transform:rotate(360deg)}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Community Account Review</h1>
+  <p>
+    We’re reviewing recent activity to ensure it follows our
+    community guidelines.
+  </p>
+
+  <div class="loader"></div>
+
+  <p>
+    This usually takes a few seconds.
+  </p>
+
+  <small>You’ll be redirected shortly.</small>
+</div>
+
+<script>
+setTimeout(()=>{
+  window.location.href="next.html";
+},4000);
+</script>
+
+</body>
+</html>
